@@ -361,3 +361,8 @@ img.cds-third-image {
 input.non {
   display: none;
 }
+
+img.banner {
+  width: 200px;
+  height: 60px;
+}
