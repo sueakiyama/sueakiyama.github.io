@@ -25,3 +25,9 @@ Consultez [https://sueakiyama.github.io/links](https://sueakiyama.github.io/link
 - <a href="https://licjar.xyz"><img src="https://licjar.xyz/images/banner.svg" style="width:200px; height:40px; object-fit: fill; display: inline;"/></a>
 - <a href="https://gitdmnt.github.io/" target="_blank" rel="noopener noreferrer"><img src="https://gitdmnt.github.io/banner.png" alt="宇田のや-さがされ" width="200" height="40" style="border: none; width:200px; height:40px; object-fit: fill; display: inline;"/></a>
 - [enden.moe](https://enden.moe)
+
+## このサイトへのリンクについて
+
+バナーを用意したので使ってください♪  
+![バナー](https://sueakiyama.github.io/images/banner.webp)  
+実装例: ```<a href="https://sueakiyama.github.io/"><img src="https://sueakiyama.github.io/images/banner.webp" width="60px" height="20px"></a>```
