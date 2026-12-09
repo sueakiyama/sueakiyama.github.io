@@ -29,5 +29,5 @@ Consultez [https://sueakiyama.github.io/links](https://sueakiyama.github.io/link
 ## このサイトへのリンクについて
 
 バナーを用意したので使ってください♪  
-![バナー](https://sueakiyama.github.io/images/banner.webp)  
-実装例: ```<a href="https://sueakiyama.github.io/"><img src="https://sueakiyama.github.io/images/banner.webp" width="60px" height="20px"></a>```
+<img src="https://sueakiyama.github.io/images/banner.webp" style="width:200px; height:40px; object-fit: fill; display: inline;">
+実装例: ```<a href="https://sueakiyama.github.io/"><img src="https://sueakiyama.github.io/images/banner.webp" width="200px" height="40px"></a>```
