@@ -363,6 +363,6 @@ input.non {
 }
 
 img.banner {
-  width: 200px;
-  height: 60px;
+  width: 200px !important;
+  height: 60px !important;
 }
