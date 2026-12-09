@@ -23,4 +23,4 @@ Consultez [https://sueakiyama.github.io/links](https://sueakiyama.github.io/link
 - [ふぁぼんのホームページ](https://fabon.info)
 - <a href="https://comphand.pages.dev/">Comph-Notes</a>
 - <a href="https://licjar.xyz"><img src="https://licjar.xyz/images/banner.svg" width=200 height=40 class="banner"/></a>
-- <a href="https://https://gitdmnt.github.io/" target="_blank" rel="noopener noreferrer"><img src="https://gitdmnt.github.io/banner.png" alt="宇田のや-さがされ" width="200" height="40" style="border: none;" class="banner"/></a>
+- <a href="https://gitdmnt.github.io/" target="_blank" rel="noopener noreferrer"><img src="https://gitdmnt.github.io/banner.png" alt="宇田のや-さがされ" width="200" height="40" style="border: none;" class="banner"/></a>
