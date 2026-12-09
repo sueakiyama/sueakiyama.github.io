@@ -22,4 +22,5 @@ Consultez [https://sueakiyama.github.io/links](https://sueakiyama.github.io/link
 - <iframe src="https://charlotteace.github.io/parts/banner" scrolling="no" frameborder="0" width="200" height="60"></iframe>
 - [ふぁぼんのホームページ](https://fabon.info)
 - [comph-note](https://comphand.pages.dev)
-- [LICJAR.XYZ](https://licjar.xyz/)
+- <a href="https://licjar.xyz"><img src="https://licjar.xyz/images/banner.svg" width=200 height=40 /></a>
+- <a href="https://https://gitdmnt.github.io/" target="_blank" rel="noopener noreferrer"><img src="https://gitdmnt.github.io/banner.png" alt="宇田のや-さがされ" width="200" height="40" style="border: none;"/></a>
