@@ -25,6 +25,7 @@ Consultez [https://sueakiyama.github.io/links](https://sueakiyama.github.io/link
 - <a href="https://licjar.xyz"><img src="https://licjar.xyz/images/banner.svg" style="width:200px; height:40px; object-fit: fill; display: inline;"/></a>
 - <a href="https://gitdmnt.github.io/" target="_blank" rel="noopener noreferrer"><img src="https://gitdmnt.github.io/banner.png" alt="宇田のや-さがされ" width="200" height="40" style="border: none; width:200px; height:40px; object-fit: fill; display: inline;"/></a>
 - <a href="https://enden.moe/"><img src="https://enden.moe/banner/enden-moe-banner.webp" alt="enden.moe" width="200" height="40" style="width:200px; height:40px; object-fit: fill; display: inline;"></a>
+- [HalCeKey](https://halcekey.github.io/)
 
 ## このサイトへのリンクについて
 
