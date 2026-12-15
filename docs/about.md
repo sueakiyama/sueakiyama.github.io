@@ -19,7 +19,7 @@ Consultez [https://sueakiyama.github.io/links](https://sueakiyama.github.io/link
 
 ## 相互リンク!
 
-- <iframe src="https://charlotteace.github.io/parts/banner" scrolling="no" frameborder="0" width="200" height="60"></iframe>
+- <iframe src="https://charlotteace.github.io/parts/banner" scrolling="no" frameborder="0" width="200" height="40"></iframe>
 - [ふぁぼんのホームページ](https://fabon.info)
 - <a href="https://comphand.pages.dev/"><img src="https://comphand.pages.dev/banner/comphnotes-banner-fix.svg" style="width:200px; height:40px; object-fit: fill; display: inline;"/></a>
 - <a href="https://licjar.xyz"><img src="https://licjar.xyz/images/banner.svg" style="width:200px; height:40px; object-fit: fill; display: inline;"/></a>
